@@ -34,3 +34,5 @@ Thumbs.db
 # SQLite Database (যদি ডেটাবেজ GitHub-এ না রাখতে চান)
 *.db
 *.sqlite3
+*.key
+*.json
