@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Build Files
+build/
+dist/
+*.spec
+
+# Generated Reports
+Reports/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite Database (যদি ডেটাবেজ GitHub-এ না রাখতে চান)
+*.db
+*.sqlite3

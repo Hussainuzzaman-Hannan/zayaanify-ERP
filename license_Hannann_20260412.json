@@ -1,0 +1,20 @@
+{
+  "customer": "Hannann",
+  "hardware_id": "1e875a7411ef72df6aeb39c9867d7e3faae7a45b248c59dc",
+  "issued": 1775978567,
+  "expires": 1807514567,
+  "features": {
+    "max_students": 100,
+    "max_staff": 20,
+    "version": "Professional",
+    "modules": [
+      "students",
+      "staff",
+      "finance",
+      "attendance",
+      "exam"
+    ]
+  },
+  "license_id": "E922721F-9914-49B2-922D-4314F0A11CFB",
+  "created_by": "Zayaanify_License_Server"
+}
